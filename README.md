@@ -77,6 +77,7 @@ I am currently interested in the following areas:
 <p>
   <img src="https://img.shields.io/badge/FAISS-172554?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/MongoDB-14532d?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MariaDB-1f2937?style=for-the-badge&logo=mariadb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Kafka-111827?style=for-the-badge&logo=apachekafka&logoColor=white"/>
   <img src="https://img.shields.io/badge/Hadoop-1d4ed8?style=for-the-badge&logo=apachehadoop&logoColor=white"/>
@@ -117,8 +118,8 @@ I am currently interested in the following areas:
 ### Data Engineering | 데이터 엔지니어링
 - 데이터 수집, 저장, 처리 흐름을 연결하는 파이프라인 구축에 관심이 있습니다.  
   I am interested in building pipelines that connect data collection, storage, and processing.
-- **MariaDB, Kafka, Hadoop, MongoDB** 등을 활용한 데이터 처리 구조를 학습하고 있습니다.  
-  I have been studying data processing architectures using **MariaDB, Kafka, Hadoop, and MongoDB**.
+- **MySQL, MariaDB, Kafka, Hadoop, MongoDB** 등을 활용한 데이터 처리 구조를 학습하고 있습니다.  
+  I have been studying data processing architectures using **MySQL, MariaDB, Kafka, Hadoop, and MongoDB**.
 - 실제 데이터를 수집하고 저장하는 자동화 작업을 프로젝트에 적용해보고 있습니다.  
   I have been applying automation for collecting and storing real-world data in projects.
 
@@ -195,23 +196,19 @@ I am currently interested in the following areas:
 
 ## Strengths | 강점
 
-- **구조 중심 사고**  
-  **Architecture-oriented thinking**  
+- **구조 중심 사고 | Architecture-oriented thinking**  
   기능 하나보다 전체 시스템이 어떻게 연결되는지를 중요하게 생각합니다.  
   I focus on how the overall system is connected, rather than on isolated features.
 
-- **객체지향적 설계 선호**  
-  **Preference for object-oriented design**  
+- **객체지향적 설계 선호 | Preference for object-oriented design**  
   유지보수와 확장을 고려한 구조를 선호합니다.  
   I prefer structures designed with maintainability and scalability in mind.
 
-- **도메인 기반 문제 해결**  
-  **Domain-driven problem solving**  
+- **도메인 기반 문제 해결 | Domain-driven problem solving**  
   범용적인 답변보다 특정 분야에 맞는 구조를 설계하는 데 관심이 있습니다.  
   I am more interested in designing structures tailored to specific domains than in generic solutions.
 
-- **서비스화 지향**  
-  **Service-oriented mindset**  
+- **서비스화 지향 | Service-oriented mindset**  
   단순 실험으로 끝나지 않고, 실제 서비스 구조로 연결될 수 있는 방향을 고민합니다.  
   I aim to go beyond experiments and think in terms of deployable service architectures.
 
@@ -226,17 +223,6 @@ I am currently interested in the following areas:
 - Data Pipeline Engineering
 - Domain-Specific AI Applications
 - AI Agent Service Architecture
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=jinbumjoo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jinbumjoo&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
-
-</div>
 
 ---
 
